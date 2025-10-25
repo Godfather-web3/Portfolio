@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">👨‍💻 My Portfolio</h1>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="themeToggle">🌙</button>
+    </nav>
+  </header>
+
+  <section id="hero" class="fade-in">
+    <h2>Hello, I’m <span class="accent">GODFATHER</span></h2>
+    <p>Frontend Developer | JavaScript Learner | Builder of Ideas</p>
+  </section>
+
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>I’m learning to build beautiful, responsive web apps using HTML, CSS, and JavaScript. This site is part of my journey with DevInvestGPT 🚀</p>
+  </section>
+
+  <section id="projects" class="fade-in">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <img src="images/project-weather.png" alt="Weather App" />
+      <h3>Weather App</h3>
+      <p>Check live weather updates using OpenWeather API and reusable JS components.</p>
+      <a href="../weather-app/index.html" target="_blank">View Project</a>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in">
+  <h2>Contact</h2>
+  <p>Let’s connect I’d love to hear from you!</p>
+
+  <form action="https://formsubmit.co/dominionc05@gmail.com" method="POST" class="contact-form">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+
+    <!-- FormSubmit Options -->
+    <input type="hidden" name="_subject" value="New Message from Portfolio!" />
+    <input type="hidden" name="_captcha" value="false" />
+    <input type="hidden" name="_next" value="thankyou.html" />
+  </form>
+</section>
+
+  <footer>
+    <p>© 2025 GODFATHER | Built with ❤️ and JavaScript</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
